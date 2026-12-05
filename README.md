@@ -38,7 +38,7 @@ AI models are downloaded separately from the installer. Performance and response
 | Component | Requirement |
 | --- | --- |
 | Operating system | Windows 11, 64-bit |
-| RAM | 16 GB recommended for Standard; 24 GB suggested for Advanced |
+| RAM | 16 GB recommended for Standard; 24 GB suggested for Advanced and better performance |
 | GPU | Optional; compatible GPU acceleration when available |
 | Storage | Sufficient free space for the application and selected AI models |
 | Internet | Required for initial model downloads; not required for subsequent local AI processing |
